@@ -2,12 +2,10 @@
 
 A production-grade RESTful API for managing tasks, built with **Java 21** and **Spring Boot 3**. It demonstrates a clean, layered architecture, input validation, standardized error handling, automated tests, interactive API documentation, containerization, and continuous integration.
 
-[![CI](https://github.com/YOUR_USERNAME/task-manager-api/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/task-manager-api/actions/workflows/ci.yml)
+[![CI](https://github.com/nataliachs/task-manager-api/actions/workflows/ci.yml/badge.svg)](https://github.com/nataliachs/task-manager-api/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-21-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3-brightgreen)
 ![License](https://img.shields.io/badge/License-MIT-blue)
-
-> Replace `YOUR_USERNAME` in the badge URL above with your GitHub username after pushing.
 
 ## Features
 
