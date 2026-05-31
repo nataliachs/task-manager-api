@@ -1,0 +1,34 @@
+### List all tasks
+GET http://localhost:8080/api/v1/tasks
+
+### Filter tasks by status
+GET http://localhost:8080/api/v1/tasks?status=TODO
+
+### Get a single task
+GET http://localhost:8080/api/v1/tasks/1
+
+### Create a task
+POST http://localhost:8080/api/v1/tasks
+Content-Type: application/json
+
+{
+  "title": "Prepare portfolio demo",
+  "description": "Walk through the Task Manager API with a recruiter",
+  "status": "TODO"
+}
+
+### Update a task
+PUT http://localhost:8080/api/v1/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Prepare portfolio demo",
+  "description": "Updated description",
+  "status": "IN_PROGRESS"
+}
+
+### Delete a task
+DELETE http://localhost:8080/api/v1/tasks/1
+
+### Health check
+GET http://localhost:8080/actuator/health
